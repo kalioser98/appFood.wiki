@@ -27,7 +27,7 @@
 
 ## 3\. Context Canvas.
 
-![ContextCanva.drawio](uploads/105654fcee5e56ba038d88108d5a2d84/ContextCanva.drawio.png)
+![image](https://github.com/user-attachments/assets/c8386dda-2fc4-4a09-8d75-c09bb5cfdda5)
 
 ## 4\. Personas.
 
